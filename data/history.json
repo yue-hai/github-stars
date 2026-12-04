@@ -40,5 +40,20 @@
         "name": "concord-net/FlClash"
       }
     ]
+  },
+  {
+    "at": "2026-12-04T01:59:16.130486+00:00",
+    "events": [
+      {
+        "type": "added",
+        "id": 41881900,
+        "name": "microsoft/vscode"
+      },
+      {
+        "type": "added",
+        "id": 1131194319,
+        "name": "DetachHead/rebased"
+      }
+    ]
   }
 ]

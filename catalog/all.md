@@ -2,7 +2,7 @@
 
 [← 返回首页](../README.md)
 
-共 100 项。用浏览器 Ctrl/Cmd+F 搜索中文用途、项目名或标签。长备注可展开。
+共 102 项。用浏览器 Ctrl/Cmd+F 搜索中文用途、项目名或标签。长备注可展开。
 
 # AI 与智能助手
 
@@ -1105,9 +1105,31 @@
 
 ## 待复核
 
+- **[DetachHead/rebased](https://github.com/DetachHead/rebased)**
+
+  **主要功能**：A git client based on the IntelliJ platform
+
+  <details>
+  <summary>备注与使用提醒</summary>
+
+  新项目尚未进行中文用途审核。
+
+  </details>
+
 - **[for-the-zero/Free-LLM-Collection](https://github.com/for-the-zero/Free-LLM-Collection)**
 
   **主要功能**：免费大模型API合集 / Free LLM api Collection
+
+  <details>
+  <summary>备注与使用提醒</summary>
+
+  新项目尚未进行中文用途审核。
+
+  </details>
+
+- **[microsoft/vscode](https://github.com/microsoft/vscode)**
+
+  **主要功能**：Visual Studio Code
 
   <details>
   <summary>备注与使用提醒</summary>
@@ -1120,9 +1142,31 @@
 
 以下项目已收藏，但尚未完成用途核对与正式分类。
 
+- **[DetachHead/rebased](https://github.com/DetachHead/rebased)**
+
+  **主要功能**：A git client based on the IntelliJ platform
+
+  <details>
+  <summary>备注与使用提醒</summary>
+
+  新项目尚未进行中文用途审核。
+
+  </details>
+
 - **[for-the-zero/Free-LLM-Collection](https://github.com/for-the-zero/Free-LLM-Collection)**
 
   **主要功能**：免费大模型API合集 / Free LLM api Collection
+
+  <details>
+  <summary>备注与使用提醒</summary>
+
+  新项目尚未进行中文用途审核。
+
+  </details>
+
+- **[microsoft/vscode](https://github.com/microsoft/vscode)**
+
+  **主要功能**：Visual Studio Code
 
   <details>
   <summary>备注与使用提醒</summary>
