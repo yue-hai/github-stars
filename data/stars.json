@@ -1,6 +1,6 @@
 {
   "owner": "yue-hai",
-  "fetched_at": "2026-12-04T01:59:16.130486+00:00",
+  "fetched_at": "2026-12-05T09:02:55.984927+00:00",
   "scope": "public-stars",
   "items": [
     {
@@ -21,8 +21,8 @@
         "archived": false,
         "disabled": false,
         "language": "C++",
-        "pushed_at": "2026-12-01T01:03:46Z",
-        "stargazers_count": 12749
+        "pushed_at": "2026-12-05T09:00:29Z",
+        "stargazers_count": 12754
       }
     },
     {
@@ -43,8 +43,8 @@
         "archived": false,
         "disabled": false,
         "language": "TypeScript",
-        "pushed_at": "2026-11-30T17:03:37Z",
-        "stargazers_count": 37340
+        "pushed_at": "2026-12-04T09:10:06Z",
+        "stargazers_count": 37342
       }
     },
     {
@@ -65,7 +65,7 @@
         "disabled": false,
         "language": "Python",
         "pushed_at": "2026-12-03T17:15:48Z",
-        "stargazers_count": 403161
+        "stargazers_count": 403234
       }
     },
     {
@@ -79,8 +79,8 @@
         "archived": false,
         "disabled": false,
         "language": "C#",
-        "pushed_at": "2026-12-03T18:32:51Z",
-        "stargazers_count": 15217
+        "pushed_at": "2026-12-05T08:26:46Z",
+        "stargazers_count": 15229
       }
     },
     {
@@ -95,7 +95,7 @@
         "disabled": false,
         "language": "CSS",
         "pushed_at": "2026-09-18T19:25:49Z",
-        "stargazers_count": 8959
+        "stargazers_count": 8961
       }
     },
     {
@@ -112,8 +112,8 @@
         "archived": false,
         "disabled": false,
         "language": "HTML",
-        "pushed_at": "2026-12-02T05:55:58Z",
-        "stargazers_count": 144750
+        "pushed_at": "2026-12-04T09:45:17Z",
+        "stargazers_count": 144828
       }
     },
     {
@@ -128,7 +128,7 @@
         "disabled": false,
         "language": null,
         "pushed_at": "2024-04-18T07:31:19Z",
-        "stargazers_count": 1718
+        "stargazers_count": 1717
       }
     },
     {
@@ -148,8 +148,8 @@
         "archived": false,
         "disabled": false,
         "language": "TypeScript",
-        "pushed_at": "2026-12-04T01:57:30Z",
-        "stargazers_count": 195729
+        "pushed_at": "2026-12-05T07:43:59Z",
+        "stargazers_count": 195409
       }
     },
     {
@@ -167,8 +167,8 @@
         "archived": false,
         "disabled": false,
         "language": "Kotlin",
-        "pushed_at": "2026-12-03T19:30:41Z",
-        "stargazers_count": 1881
+        "pushed_at": "2026-12-05T00:51:53Z",
+        "stargazers_count": 1886
       }
     },
     {
@@ -196,8 +196,8 @@
         "archived": false,
         "disabled": false,
         "language": "Python",
-        "pushed_at": "2026-12-02T21:04:06Z",
-        "stargazers_count": 502838
+        "pushed_at": "2026-12-04T22:04:24Z",
+        "stargazers_count": 503017
       }
     },
     {
@@ -220,7 +220,7 @@
         "disabled": false,
         "language": "C#",
         "pushed_at": "2026-10-14T15:04:38Z",
-        "stargazers_count": 28043
+        "stargazers_count": 28050
       }
     },
     {
@@ -242,8 +242,8 @@
         "archived": false,
         "disabled": false,
         "language": "Rust",
-        "pushed_at": "2026-11-27T03:39:00Z",
-        "stargazers_count": 1108
+        "pushed_at": "2026-12-04T15:15:01Z",
+        "stargazers_count": 1110
       }
     },
     {
@@ -287,8 +287,8 @@
         "archived": false,
         "disabled": false,
         "language": "C++",
-        "pushed_at": "2026-11-30T19:56:30Z",
-        "stargazers_count": 21065
+        "pushed_at": "2026-12-04T09:16:52Z",
+        "stargazers_count": 21077
       }
     },
     {
@@ -307,8 +307,8 @@
         "archived": false,
         "disabled": false,
         "language": "Java",
-        "pushed_at": "2026-12-03T15:41:22Z",
-        "stargazers_count": 4605
+        "pushed_at": "2026-12-04T16:45:45Z",
+        "stargazers_count": 4613
       }
     },
     {
@@ -333,8 +333,8 @@
         "archived": false,
         "disabled": false,
         "language": "C",
-        "pushed_at": "2026-12-03T18:21:48Z",
-        "stargazers_count": 156499
+        "pushed_at": "2026-12-04T21:24:25Z",
+        "stargazers_count": 156613
       }
     },
     {
@@ -360,8 +360,8 @@
         "archived": false,
         "disabled": false,
         "language": "TypeScript",
-        "pushed_at": "2026-12-02T18:46:29Z",
-        "stargazers_count": 59151
+        "pushed_at": "2026-12-05T04:48:48Z",
+        "stargazers_count": 59188
       }
     },
     {
@@ -391,7 +391,7 @@
         "disabled": false,
         "language": "Python",
         "pushed_at": "2026-10-24T07:01:38Z",
-        "stargazers_count": 2350
+        "stargazers_count": 2349
       }
     },
     {
@@ -434,7 +434,7 @@
         "disabled": false,
         "language": "Rust",
         "pushed_at": "2025-08-21T12:52:00Z",
-        "stargazers_count": 1422
+        "stargazers_count": 1421
       }
     },
     {
@@ -485,7 +485,7 @@
         "disabled": false,
         "language": "C",
         "pushed_at": "2025-03-11T19:12:09Z",
-        "stargazers_count": 32812
+        "stargazers_count": 32819
       }
     },
     {
@@ -511,7 +511,7 @@
         "disabled": false,
         "language": "Go",
         "pushed_at": "2026-12-03T12:57:44Z",
-        "stargazers_count": 15930
+        "stargazers_count": 15935
       }
     },
     {
@@ -565,7 +565,7 @@
         "disabled": false,
         "language": "Batchfile",
         "pushed_at": "2026-11-11T14:30:12Z",
-        "stargazers_count": 201977
+        "stargazers_count": 202123
       }
     },
     {
@@ -586,7 +586,7 @@
         "disabled": false,
         "language": null,
         "pushed_at": "2026-11-17T15:15:21Z",
-        "stargazers_count": 104525
+        "stargazers_count": 104552
       }
     },
     {
@@ -627,7 +627,7 @@
         "disabled": false,
         "language": "Go",
         "pushed_at": "2026-11-23T08:42:34Z",
-        "stargazers_count": 17640
+        "stargazers_count": 17650
       }
     },
     {
@@ -645,7 +645,7 @@
         "disabled": false,
         "language": "Java",
         "pushed_at": "2026-10-14T04:37:33Z",
-        "stargazers_count": 25778
+        "stargazers_count": 25794
       }
     },
     {
@@ -660,7 +660,7 @@
         "disabled": false,
         "language": null,
         "pushed_at": "2026-07-06T02:20:42Z",
-        "stargazers_count": 24313
+        "stargazers_count": 24309
       }
     },
     {
@@ -681,8 +681,8 @@
         "archived": false,
         "disabled": false,
         "language": "Lua",
-        "pushed_at": "2026-11-11T10:50:25Z",
-        "stargazers_count": 20513
+        "pushed_at": "2026-12-04T06:15:17Z",
+        "stargazers_count": 20527
       }
     },
     {
@@ -699,8 +699,8 @@
         "archived": false,
         "disabled": false,
         "language": "TypeScript",
-        "pushed_at": "2026-12-02T12:07:01Z",
-        "stargazers_count": 2063
+        "pushed_at": "2026-12-05T01:21:04Z",
+        "stargazers_count": 2065
       }
     },
     {
@@ -769,8 +769,8 @@
         "archived": false,
         "disabled": false,
         "language": "C++",
-        "pushed_at": "2026-12-03T22:36:44Z",
-        "stargazers_count": 24921
+        "pushed_at": "2026-12-04T22:53:27Z",
+        "stargazers_count": 24949
       }
     },
     {
@@ -850,8 +850,8 @@
         "archived": false,
         "disabled": false,
         "language": "Dart",
-        "pushed_at": "2026-12-03T18:29:01Z",
-        "stargazers_count": 9132
+        "pushed_at": "2026-12-05T08:50:45Z",
+        "stargazers_count": 9141
       }
     },
     {
@@ -935,7 +935,7 @@
         "archived": false,
         "disabled": false,
         "language": "TypeScript",
-        "pushed_at": "2026-12-03T13:24:36Z",
+        "pushed_at": "2026-12-05T06:41:44Z",
         "stargazers_count": 5281
       }
     },
@@ -971,7 +971,7 @@
         "disabled": false,
         "language": "Go",
         "pushed_at": "2026-09-12T20:20:53Z",
-        "stargazers_count": 2081
+        "stargazers_count": 2080
       }
     },
     {
@@ -988,7 +988,7 @@
         "disabled": false,
         "language": "JavaScript",
         "pushed_at": "2026-11-12T09:44:12Z",
-        "stargazers_count": 2924
+        "stargazers_count": 2923
       }
     },
     {
@@ -1003,7 +1003,7 @@
         "disabled": false,
         "language": "TypeScript",
         "pushed_at": "2026-11-09T13:54:31Z",
-        "stargazers_count": 604
+        "stargazers_count": 605
       }
     },
     {
@@ -1025,7 +1025,7 @@
         "disabled": false,
         "language": "HTML",
         "pushed_at": "2026-10-22T05:56:54Z",
-        "stargazers_count": 36359
+        "stargazers_count": 36363
       }
     },
     {
@@ -1078,7 +1078,7 @@
         "disabled": false,
         "language": "HTML",
         "pushed_at": "2026-08-26T02:28:29Z",
-        "stargazers_count": 1564
+        "stargazers_count": 1565
       }
     },
     {
@@ -1092,8 +1092,8 @@
         "archived": false,
         "disabled": false,
         "language": "Kotlin",
-        "pushed_at": "2026-11-30T10:51:03Z",
-        "stargazers_count": 50741
+        "pushed_at": "2026-12-04T23:54:13Z",
+        "stargazers_count": 50828
       }
     },
     {
@@ -1108,7 +1108,7 @@
         "disabled": false,
         "language": "HTML",
         "pushed_at": "2024-07-13T02:44:33Z",
-        "stargazers_count": 20303
+        "stargazers_count": 20300
       }
     },
     {
@@ -1123,7 +1123,7 @@
         "disabled": false,
         "language": "Lua",
         "pushed_at": "2026-11-10T03:39:39Z",
-        "stargazers_count": 1815
+        "stargazers_count": 1817
       }
     },
     {
@@ -1138,7 +1138,7 @@
         "disabled": false,
         "language": "C#",
         "pushed_at": "2026-11-29T14:08:11Z",
-        "stargazers_count": 5127
+        "stargazers_count": 5129
       }
     },
     {
@@ -1172,7 +1172,7 @@
         "disabled": false,
         "language": "Python",
         "pushed_at": "2026-10-27T15:00:54Z",
-        "stargazers_count": 1854
+        "stargazers_count": 1853
       }
     },
     {
@@ -1203,7 +1203,7 @@
         "disabled": false,
         "language": "TypeScript",
         "pushed_at": "2026-10-28T03:01:45Z",
-        "stargazers_count": 5988
+        "stargazers_count": 5991
       }
     },
     {
@@ -1235,8 +1235,8 @@
         "archived": false,
         "disabled": false,
         "language": "Python",
-        "pushed_at": "2026-12-03T14:38:27Z",
-        "stargazers_count": 47912
+        "pushed_at": "2026-12-05T07:04:05Z",
+        "stargazers_count": 47965
       }
     },
     {
@@ -1255,7 +1255,7 @@
         "disabled": false,
         "language": "JavaScript",
         "pushed_at": "2026-11-22T10:00:24Z",
-        "stargazers_count": 36359
+        "stargazers_count": 36403
       }
     },
     {
@@ -1277,7 +1277,7 @@
         "disabled": false,
         "language": "Python",
         "pushed_at": "2025-06-23T12:16:37Z",
-        "stargazers_count": 21398
+        "stargazers_count": 21399
       }
     },
     {
@@ -1311,7 +1311,7 @@
         "disabled": false,
         "language": "TypeScript",
         "pushed_at": "2026-10-20T10:19:31Z",
-        "stargazers_count": 88994
+        "stargazers_count": 88982
       }
     },
     {
@@ -1401,7 +1401,7 @@
         "disabled": false,
         "language": "GLSL",
         "pushed_at": "2026-11-29T12:41:19Z",
-        "stargazers_count": 5219
+        "stargazers_count": 5220
       }
     },
     {
@@ -1416,7 +1416,7 @@
         "disabled": false,
         "language": "Python",
         "pushed_at": "2025-12-01T19:17:07Z",
-        "stargazers_count": 54026
+        "stargazers_count": 54033
       }
     },
     {
@@ -1441,7 +1441,7 @@
         "disabled": false,
         "language": "Dart",
         "pushed_at": "2026-11-26T07:58:26Z",
-        "stargazers_count": 67250
+        "stargazers_count": 67486
       }
     },
     {
@@ -1494,8 +1494,8 @@
         "archived": false,
         "disabled": false,
         "language": "Kotlin",
-        "pushed_at": "2026-12-03T13:50:03Z",
-        "stargazers_count": 2759
+        "pushed_at": "2026-12-05T04:15:53Z",
+        "stargazers_count": 2762
       }
     },
     {
@@ -1515,7 +1515,7 @@
         "disabled": false,
         "language": "Python",
         "pushed_at": "2025-11-07T20:31:24Z",
-        "stargazers_count": 4659
+        "stargazers_count": 4662
       }
     },
     {
@@ -1554,7 +1554,7 @@
         "disabled": false,
         "language": "Shell",
         "pushed_at": "2026-11-13T20:16:49Z",
-        "stargazers_count": 54465
+        "stargazers_count": 54470
       }
     },
     {
@@ -1575,7 +1575,7 @@
         "disabled": false,
         "language": "Python",
         "pushed_at": "2025-10-22T02:37:00Z",
-        "stargazers_count": 777
+        "stargazers_count": 778
       }
     },
     {
@@ -1595,7 +1595,7 @@
         "disabled": false,
         "language": null,
         "pushed_at": "2026-11-12T03:26:19Z",
-        "stargazers_count": 12949
+        "stargazers_count": 12956
       }
     },
     {
@@ -1625,7 +1625,7 @@
         "disabled": false,
         "language": null,
         "pushed_at": "2025-12-23T07:29:26Z",
-        "stargazers_count": 3710
+        "stargazers_count": 3711
       }
     },
     {
@@ -1665,7 +1665,7 @@
         "disabled": false,
         "language": "Kotlin",
         "pushed_at": "2026-11-27T08:08:21Z",
-        "stargazers_count": 3829
+        "stargazers_count": 3830
       }
     },
     {
@@ -1694,8 +1694,8 @@
         "archived": false,
         "disabled": false,
         "language": "Python",
-        "pushed_at": "2026-12-03T14:58:38Z",
-        "stargazers_count": 1579
+        "pushed_at": "2026-12-04T07:10:49Z",
+        "stargazers_count": 1582
       }
     },
     {
@@ -1710,7 +1710,7 @@
         "disabled": false,
         "language": "HTML",
         "pushed_at": "2026-10-12T17:37:14Z",
-        "stargazers_count": 4180
+        "stargazers_count": 4182
       }
     },
     {
@@ -1732,7 +1732,7 @@
         "disabled": false,
         "language": null,
         "pushed_at": "2026-06-13T12:44:49Z",
-        "stargazers_count": 9879
+        "stargazers_count": 9881
       }
     },
     {
@@ -1746,8 +1746,8 @@
         "archived": false,
         "disabled": false,
         "language": "JavaScript",
-        "pushed_at": "2026-12-03T20:06:03Z",
-        "stargazers_count": 5172
+        "pushed_at": "2026-12-05T02:49:22Z",
+        "stargazers_count": 5174
       }
     },
     {
@@ -1770,7 +1770,7 @@
         "disabled": false,
         "language": "Python",
         "pushed_at": "2026-09-28T06:45:47Z",
-        "stargazers_count": 22395
+        "stargazers_count": 22401
       }
     },
     {
@@ -1803,7 +1803,7 @@
         "disabled": false,
         "language": null,
         "pushed_at": "2026-12-03T18:56:53Z",
-        "stargazers_count": 98783
+        "stargazers_count": 98828
       }
     },
     {
@@ -1841,7 +1841,7 @@
         "disabled": false,
         "language": "TypeScript",
         "pushed_at": "2026-11-28T16:07:09Z",
-        "stargazers_count": 745
+        "stargazers_count": 747
       }
     },
     {
@@ -1879,7 +1879,7 @@
         "archived": false,
         "disabled": false,
         "language": "Visual Basic .NET",
-        "pushed_at": "2026-12-01T13:55:42Z",
+        "pushed_at": "2026-12-04T11:33:02Z",
         "stargazers_count": 8590
       }
     },
@@ -1899,8 +1899,8 @@
         "archived": false,
         "disabled": false,
         "language": "Go",
-        "pushed_at": "2026-12-03T23:43:05Z",
-        "stargazers_count": 25992
+        "pushed_at": "2026-12-05T02:29:31Z",
+        "stargazers_count": 26003
       }
     },
     {
@@ -1915,7 +1915,7 @@
         "disabled": false,
         "language": "Go",
         "pushed_at": "2026-11-05T10:16:27Z",
-        "stargazers_count": 490
+        "stargazers_count": 489
       }
     },
     {
@@ -1929,8 +1929,8 @@
         "archived": false,
         "disabled": false,
         "language": "Java",
-        "pushed_at": "2026-11-27T09:30:57Z",
-        "stargazers_count": 6701
+        "pushed_at": "2026-12-05T06:24:32Z",
+        "stargazers_count": 6710
       }
     },
     {
@@ -1965,8 +1965,8 @@
         "archived": false,
         "disabled": false,
         "language": "Python",
-        "pushed_at": "2026-12-03T16:41:10Z",
-        "stargazers_count": 50533
+        "pushed_at": "2026-12-04T18:01:07Z",
+        "stargazers_count": 50557
       }
     },
     {
@@ -1980,8 +1980,8 @@
         "archived": false,
         "disabled": false,
         "language": "Kotlin",
-        "pushed_at": "2026-12-03T05:45:47Z",
-        "stargazers_count": 1971
+        "pushed_at": "2026-12-05T04:11:06Z",
+        "stargazers_count": 1980
       }
     },
     {
@@ -2009,8 +2009,8 @@
         "archived": false,
         "disabled": false,
         "language": "Rust",
-        "pushed_at": "2026-12-04T01:56:36Z",
-        "stargazers_count": 26516
+        "pushed_at": "2026-12-05T03:23:30Z",
+        "stargazers_count": 26555
       }
     },
     {
@@ -2045,7 +2045,7 @@
         "disabled": false,
         "language": "TypeScript",
         "pushed_at": "2026-11-28T12:36:09Z",
-        "stargazers_count": 290621
+        "stargazers_count": 291082
       }
     },
     {
@@ -2065,8 +2065,8 @@
         "archived": false,
         "disabled": false,
         "language": "JavaScript",
-        "pushed_at": "2026-12-03T22:52:18Z",
-        "stargazers_count": 26147
+        "pushed_at": "2026-12-04T22:50:11Z",
+        "stargazers_count": 26219
       }
     },
     {
@@ -2081,7 +2081,7 @@
         "disabled": false,
         "language": "Dart",
         "pushed_at": "2026-12-01T11:02:40Z",
-        "stargazers_count": 1187
+        "stargazers_count": 1197
       }
     }
   ]
