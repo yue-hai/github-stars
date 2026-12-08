@@ -55,5 +55,21 @@
         "name": "DetachHead/rebased"
       }
     ]
+  },
+  {
+    "at": "2026-12-08T11:51:56.621014+00:00",
+    "events": [
+      {
+        "type": "added",
+        "id": 1459753673,
+        "name": "zoewys/dsh-external-agents"
+      },
+      {
+        "type": "renamed",
+        "id": 805199381,
+        "from": "gurecn/YuyanIme",
+        "name": "gurecn/YuyanIme-android"
+      }
+    ]
   }
 ]

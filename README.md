@@ -1,6 +1,6 @@
 # 月海的 GitHub 收藏导航
 
-**102 个公开收藏 · 11 个分类** · 内容快照 2026-12-07（UTC）
+**103 个公开收藏 · 11 个分类** · 内容快照 2026-12-08（UTC）
 
 > 按用途找工具，直接在 GitHub 浏览。无需安装、登录第三方服务或部署应用。
 
@@ -48,7 +48,7 @@
   游戏工具 / 生活与社会资料<br>
   游戏任务助手与验证工具放在游戏分区；食谱、健康与社会资料放在参考资料分区。自动化、游戏 Mod 和生活参考各有使用边界，详见条目备注。
 
-- **[待分类](catalog/pending.md)** · 3 项<br>
+- **[待分类](catalog/pending.md)** · 4 项<br>
   待复核<br>
   新收藏的临时入口，等待用途核对与分类。
 
@@ -56,6 +56,8 @@
 
 按 GitHub 收藏时间展示最近 8 项，不代表本次同步新增。
 
+- [zoewys/dsh-external-agents](https://github.com/zoewys/dsh-external-agents) — Use Kimi Code and Codex in native DeepSeek Harness chats, or delegate to them as subagents over ACP.<br>
+  <sub>2026-12-07 · <a href="catalog/pending.md">待分类</a></sub>
 - [microsoft/vscode](https://github.com/microsoft/vscode) — Visual Studio Code<br>
   <sub>2026-12-04 · <a href="catalog/pending.md">待分类</a></sub>
 - [DetachHead/rebased](https://github.com/DetachHead/rebased) — A git client based on the IntelliJ platform<br>
@@ -70,8 +72,6 @@
   <sub>2026-09-08 · <a href="catalog/ai.md">AI 与智能助手</a></sub>
 - [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) — MCP 服务资源清单，查找 AI 外部工具集成<br>
   <sub>2026-09-06 · <a href="catalog/ai.md">AI 与智能助手</a></sub>
-- [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) — 罗技鼠标按键、DPI 和滚轮行为配置工具<br>
-  <sub>2026-08-26 · <a href="catalog/devices.md">设备与系统增强</a></sub>
 
 <details>
 <summary>维护状态提醒（5 项）</summary>

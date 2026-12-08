@@ -2,7 +2,7 @@
 
 [← 返回首页](../README.md)
 
-共 102 项。用浏览器 Ctrl/Cmd+F 搜索中文用途、项目名或标签。长备注可展开。
+共 103 项。用浏览器 Ctrl/Cmd+F 搜索中文用途、项目名或标签。长备注可展开。
 
 # AI 与智能助手
 
@@ -151,7 +151,7 @@
 
   **标签**：`Obsidian` · `大纲`
 
-- **[gurecn/YuyanIme](https://github.com/gurecn/YuyanIme)**
+- **[gurecn/YuyanIme-android](https://github.com/gurecn/YuyanIme-android)**
 
   **主要功能**：Android Rime输入法，支持九宫格/双拼/手写、剪贴板短语、主题及悬浮键盘；需Android 6+，厂商权限有影响。
 
@@ -1138,6 +1138,17 @@
 
   </details>
 
+- **[zoewys/dsh-external-agents](https://github.com/zoewys/dsh-external-agents)**
+
+  **主要功能**：Use Kimi Code and Codex in native DeepSeek Harness chats, or delegate to them as subagents over ACP.
+
+  <details>
+  <summary>备注与使用提醒</summary>
+
+  新项目尚未进行中文用途审核。
+
+  </details>
+
 # 待分类
 
 以下项目已收藏，但尚未完成用途核对与正式分类。
@@ -1167,6 +1178,17 @@
 - **[microsoft/vscode](https://github.com/microsoft/vscode)**
 
   **主要功能**：Visual Studio Code
+
+  <details>
+  <summary>备注与使用提醒</summary>
+
+  新项目尚未进行中文用途审核。
+
+  </details>
+
+- **[zoewys/dsh-external-agents](https://github.com/zoewys/dsh-external-agents)**
+
+  **主要功能**：Use Kimi Code and Codex in native DeepSeek Harness chats, or delegate to them as subagents over ACP.
 
   <details>
   <summary>备注与使用提醒</summary>

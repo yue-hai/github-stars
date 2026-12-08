@@ -2,7 +2,7 @@
 
 [← 返回首页](../README.md) · [全部收藏](all.md)
 
-共 3 项 · 快照 2026-12-07（UTC）。以下项目尚未完成用途核对与正式分类。
+共 4 项 · 快照 2026-12-08（UTC）。以下项目尚未完成用途核对与正式分类。
 
 - **[DetachHead/rebased](https://github.com/DetachHead/rebased)**
 
@@ -29,6 +29,17 @@
 - **[microsoft/vscode](https://github.com/microsoft/vscode)**
 
   **主要功能**：Visual Studio Code
+
+  <details>
+  <summary>备注与使用提醒</summary>
+
+  新项目尚未进行中文用途审核。
+
+  </details>
+
+- **[zoewys/dsh-external-agents](https://github.com/zoewys/dsh-external-agents)**
+
+  **主要功能**：Use Kimi Code and Codex in native DeepSeek Harness chats, or delegate to them as subagents over ACP.
 
   <details>
   <summary>备注与使用提醒</summary>

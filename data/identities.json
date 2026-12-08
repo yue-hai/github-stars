@@ -27,7 +27,8 @@
     "iDvel/rime-ice"
   ],
   "805199381": [
-    "gurecn/YuyanIme"
+    "gurecn/YuyanIme",
+    "gurecn/YuyanIme-android"
   ],
   "1147094660": [
     "HKUDS/nanobot"
@@ -309,5 +310,8 @@
   ],
   "1131194319": [
     "DetachHead/rebased"
+  ],
+  "1459753673": [
+    "zoewys/dsh-external-agents"
   ]
 }
