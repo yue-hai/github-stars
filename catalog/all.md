@@ -2,7 +2,7 @@
 
 [← 返回首页](../README.md)
 
-共 103 项。用浏览器 Ctrl/Cmd+F 搜索中文用途、项目名或标签。长备注可展开。
+共 104 项。用浏览器 Ctrl/Cmd+F 搜索中文用途、项目名或标签。长备注可展开。
 
 # AI 与智能助手
 
@@ -1127,6 +1127,17 @@
 
   </details>
 
+- **[jingyi0605/Codingns4DSH](https://github.com/jingyi0605/Codingns4DSH)**
+
+  **主要功能**：把外部 Agent CLI、持久终端、工作区调试和远程访问，装进 DSH 原生界面。
+
+  <details>
+  <summary>备注与使用提醒</summary>
+
+  新项目尚未进行中文用途审核。
+
+  </details>
+
 - **[microsoft/vscode](https://github.com/microsoft/vscode)**
 
   **主要功能**：Visual Studio Code
@@ -1167,6 +1178,17 @@
 - **[for-the-zero/Free-LLM-Collection](https://github.com/for-the-zero/Free-LLM-Collection)**
 
   **主要功能**：免费大模型API合集 / Free LLM api Collection
+
+  <details>
+  <summary>备注与使用提醒</summary>
+
+  新项目尚未进行中文用途审核。
+
+  </details>
+
+- **[jingyi0605/Codingns4DSH](https://github.com/jingyi0605/Codingns4DSH)**
+
+  **主要功能**：把外部 Agent CLI、持久终端、工作区调试和远程访问，装进 DSH 原生界面。
 
   <details>
   <summary>备注与使用提醒</summary>
