@@ -2,7 +2,7 @@
 
 [← 返回首页](../README.md)
 
-共 104 项。用浏览器 Ctrl/Cmd+F 搜索中文用途、项目名或标签。长备注可展开。
+共 103 项。用浏览器 Ctrl/Cmd+F 搜索中文用途、项目名或标签。长备注可展开。
 
 # AI 与智能助手
 
@@ -335,14 +335,6 @@
 
   **标签**：`SSH` · `终端` · `SFTP`
 
-- **[lollipopkit/flutter_server_box](https://github.com/lollipopkit/flutter_server_box)**
-
-  **主要功能**：移动端ServerBox客户端/工具箱，可查看服务器状态并通过SSH等方式管理主机；需配置主机和认证，保护密钥/密码。
-
-  **适用场景**：需要在移动端查看服务器状态、使用服务器管理工具箱时参考；与 server\_box\_monitor 配套关系需按具体功能核对。
-
-  **标签**：`SSH` · `监控` · `移动端`
-
 - **[lollipopkit/server_box_monitor](https://github.com/lollipopkit/server_box_monitor)**
 
   **主要功能**：ServerBox配套服务端监控组件，在服务器侧采集状态供客户端查看；需配置认证并限制网络暴露。
@@ -350,6 +342,14 @@
   **适用场景**：使用 ServerBox 生态、需要在被监控服务器上放置配套监控端时参考；它不是用户日常操作的完整客户端。
 
   **标签**：`监控` · `服务器`
+
+- **[lollipopkit/ServerBox](https://github.com/lollipopkit/ServerBox)**
+
+  **主要功能**：移动端ServerBox客户端/工具箱，可查看服务器状态并通过SSH等方式管理主机；需配置主机和认证，保护密钥/密码。
+
+  **适用场景**：需要在移动端查看服务器状态、使用服务器管理工具箱时参考；与 server\_box\_monitor 配套关系需按具体功能核对。
+
+  **标签**：`SSH` · `监控` · `移动端`
 
 ## 部署资源与容器
 
@@ -1127,17 +1127,6 @@
 
   </details>
 
-- **[jingyi0605/Codingns4DSH](https://github.com/jingyi0605/Codingns4DSH)**
-
-  **主要功能**：把外部 Agent CLI、持久终端、工作区调试和远程访问，装进 DSH 原生界面。
-
-  <details>
-  <summary>备注与使用提醒</summary>
-
-  新项目尚未进行中文用途审核。
-
-  </details>
-
 - **[microsoft/vscode](https://github.com/microsoft/vscode)**
 
   **主要功能**：Visual Studio Code
@@ -1149,9 +1138,9 @@
 
   </details>
 
-- **[zoewys/dsh-external-agents](https://github.com/zoewys/dsh-external-agents)**
+- **[shkzhang/dsh-together](https://github.com/shkzhang/dsh-together)**
 
-  **主要功能**：Use Kimi Code and Codex in native DeepSeek Harness chats, or delegate to them as subagents over ACP.
+  **主要功能**：HarnessTogether — A multi-harness plugin for DeepSeek Harness (DSH). Seamlessly switch between Claude Code, Codex, OpenCode and other AI coding agents within the same conversation, with shared context, native tools, permissions, and a unified DSH UI. 多 Harness 聚合插件，同一对话内无缝切换，共享上下文，保留原生工具与权限机制，统一兼容 DSH UI 和交互体验。
 
   <details>
   <summary>备注与使用提醒</summary>
@@ -1186,17 +1175,6 @@
 
   </details>
 
-- **[jingyi0605/Codingns4DSH](https://github.com/jingyi0605/Codingns4DSH)**
-
-  **主要功能**：把外部 Agent CLI、持久终端、工作区调试和远程访问，装进 DSH 原生界面。
-
-  <details>
-  <summary>备注与使用提醒</summary>
-
-  新项目尚未进行中文用途审核。
-
-  </details>
-
 - **[microsoft/vscode](https://github.com/microsoft/vscode)**
 
   **主要功能**：Visual Studio Code
@@ -1208,9 +1186,9 @@
 
   </details>
 
-- **[zoewys/dsh-external-agents](https://github.com/zoewys/dsh-external-agents)**
+- **[shkzhang/dsh-together](https://github.com/shkzhang/dsh-together)**
 
-  **主要功能**：Use Kimi Code and Codex in native DeepSeek Harness chats, or delegate to them as subagents over ACP.
+  **主要功能**：HarnessTogether — A multi-harness plugin for DeepSeek Harness (DSH). Seamlessly switch between Claude Code, Codex, OpenCode and other AI coding agents within the same conversation, with shared context, native tools, permissions, and a unified DSH UI. 多 Harness 聚合插件，同一对话内无缝切换，共享上下文，保留原生工具与权限机制，统一兼容 DSH UI 和交互体验。
 
   <details>
   <summary>备注与使用提醒</summary>

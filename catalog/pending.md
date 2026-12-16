@@ -2,7 +2,7 @@
 
 [← 返回首页](../README.md) · [全部收藏](all.md)
 
-共 5 项 · 快照 2026-12-15（UTC）。以下项目尚未完成用途核对与正式分类。
+共 4 项 · 快照 2026-12-16（UTC）。以下项目尚未完成用途核对与正式分类。
 
 - **[DetachHead/rebased](https://github.com/DetachHead/rebased)**
 
@@ -26,17 +26,6 @@
 
   </details>
 
-- **[jingyi0605/Codingns4DSH](https://github.com/jingyi0605/Codingns4DSH)**
-
-  **主要功能**：把外部 Agent CLI、持久终端、工作区调试和远程访问，装进 DSH 原生界面。
-
-  <details>
-  <summary>备注与使用提醒</summary>
-
-  新项目尚未进行中文用途审核。
-
-  </details>
-
 - **[microsoft/vscode](https://github.com/microsoft/vscode)**
 
   **主要功能**：Visual Studio Code
@@ -48,9 +37,9 @@
 
   </details>
 
-- **[zoewys/dsh-external-agents](https://github.com/zoewys/dsh-external-agents)**
+- **[shkzhang/dsh-together](https://github.com/shkzhang/dsh-together)**
 
-  **主要功能**：Use Kimi Code and Codex in native DeepSeek Harness chats, or delegate to them as subagents over ACP.
+  **主要功能**：HarnessTogether — A multi-harness plugin for DeepSeek Harness (DSH). Seamlessly switch between Claude Code, Codex, OpenCode and other AI coding agents within the same conversation, with shared context, native tools, permissions, and a unified DSH UI. 多 Harness 聚合插件，同一对话内无缝切换，共享上下文，保留原生工具与权限机制，统一兼容 DSH UI 和交互体验。
 
   <details>
   <summary>备注与使用提醒</summary>

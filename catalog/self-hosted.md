@@ -2,7 +2,7 @@
 
 [← 返回首页](../README.md) · [全部收藏](all.md) · [待分类](pending.md)
 
-共 14 项 · 快照 2026-12-15（UTC）。按用途分组；平台和技术见标签。
+共 14 项 · 快照 2026-12-16（UTC）。按用途分组；平台和技术见标签。
 
 既有可部署服务，也有项目清单和运维客户端。找软件先看部署资源；管理主机看远程与监控；统一文件入口和同步看导航与文件服务。
 
@@ -29,14 +29,6 @@
 
   **标签**：`SSH` · `终端` · `SFTP`
 
-- **[lollipopkit/flutter_server_box](https://github.com/lollipopkit/flutter_server_box)**
-
-  **主要功能**：移动端ServerBox客户端/工具箱，可查看服务器状态并通过SSH等方式管理主机；需配置主机和认证，保护密钥/密码。
-
-  **适用场景**：需要在移动端查看服务器状态、使用服务器管理工具箱时参考；与 server\_box\_monitor 配套关系需按具体功能核对。
-
-  **标签**：`SSH` · `监控` · `移动端`
-
 - **[lollipopkit/server_box_monitor](https://github.com/lollipopkit/server_box_monitor)**
 
   **主要功能**：ServerBox配套服务端监控组件，在服务器侧采集状态供客户端查看；需配置认证并限制网络暴露。
@@ -44,6 +36,14 @@
   **适用场景**：使用 ServerBox 生态、需要在被监控服务器上放置配套监控端时参考；它不是用户日常操作的完整客户端。
 
   **标签**：`监控` · `服务器`
+
+- **[lollipopkit/ServerBox](https://github.com/lollipopkit/ServerBox)**
+
+  **主要功能**：移动端ServerBox客户端/工具箱，可查看服务器状态并通过SSH等方式管理主机；需配置主机和认证，保护密钥/密码。
+
+  **适用场景**：需要在移动端查看服务器状态、使用服务器管理工具箱时参考；与 server\_box\_monitor 配套关系需按具体功能核对。
+
+  **标签**：`SSH` · `监控` · `移动端`
 
 <a id="section-2"></a>
 ## 部署资源与容器
